@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="sohan.ts — studying B.Tech CSE at KIIT, building Aspirova and Apex Intel, focused on AI systems, data and security, open to internships">
+  <defs>
+    <clipPath id="c"><rect width="800" height="440" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="800" height="440" fill="#0b1120"/>
+    <rect width="800" height="56" fill="#111827"/>
+    <line x1="0" y1="56" x2="800" y2="56" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g fill="#ffffff" fill-opacity="0.14">
+      <circle cx="32" cy="28" r="7"/><circle cx="56" cy="28" r="7"/><circle cx="80" cy="28" r="7"/>
+    </g>
+    <text x="400" y="35" text-anchor="middle" fill="#7c8599" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">sohan.ts</text>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" xml:space="preserve">
+      <g fill="#475569" text-anchor="end">
+        <text x="56" y="108">1</text><text x="56" y="144">2</text><text x="56" y="180">3</text>
+        <text x="56" y="216">4</text><text x="56" y="252">5</text><text x="56" y="288">6</text>
+        <text x="56" y="324">7</text><text x="56" y="360">8</text><text x="56" y="396">9</text>
+      </g>
+      <text x="84" y="108"><tspan fill="#94a3b8">const</tspan><tspan fill="#dae2fd"> sohan </tspan><tspan fill="#94a3b8">=</tspan><tspan fill="#dae2fd"> {</tspan></text>
+      <text x="109" y="144"><tspan fill="#adc6ff">studying</tspan><tspan fill="#dae2fd">: </tspan><tspan fill="#a7c4a0">"B.Tech CSE @ KIIT"</tspan><tspan fill="#dae2fd">,</tspan></text>
+      <text x="109" y="180"><tspan fill="#adc6ff">building</tspan><tspan fill="#dae2fd">: [</tspan><tspan fill="#a7c4a0">"Aspirova"</tspan><tspan fill="#dae2fd">, </tspan><tspan fill="#a7c4a0">"Apex Intel"</tspan><tspan fill="#dae2fd">],</tspan></text>
+      <text x="109" y="216"><tspan fill="#adc6ff">focus</tspan><tspan fill="#dae2fd">: [</tspan><tspan fill="#a7c4a0">"AI systems"</tspan><tspan fill="#dae2fd">, </tspan><tspan fill="#a7c4a0">"Data"</tspan><tspan fill="#dae2fd">, </tspan><tspan fill="#a7c4a0">"Security"</tspan><tspan fill="#dae2fd">],</tspan></text>
+      <text x="109" y="252"><tspan fill="#adc6ff">learning</tspan><tspan fill="#dae2fd">: [</tspan><tspan fill="#a7c4a0">"DSA"</tspan><tspan fill="#dae2fd">, </tspan><tspan fill="#a7c4a0">"GenAI"</tspan><tspan fill="#dae2fd">],</tspan></text>
+      <text x="109" y="288"><tspan fill="#adc6ff">cgpa</tspan><tspan fill="#dae2fd">: </tspan><tspan fill="#e2b98f">8.75</tspan><tspan fill="#dae2fd">,</tspan></text>
+      <text x="109" y="324"><tspan fill="#adc6ff">openTo</tspan><tspan fill="#dae2fd">: </tspan><tspan fill="#a7c4a0">"Internships"</tspan><tspan fill="#dae2fd">,</tspan></text>
+      <text x="84" y="360"><tspan fill="#dae2fd">};</tspan></text>
+      <text x="84" y="396"><tspan fill="#475569">// sohan16.com</tspan><tspan fill="#adc6ff">▍</tspan></text>
+    </g>
+    <rect x="0.5" y="0.5" width="799" height="439" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  </g>
+</svg>

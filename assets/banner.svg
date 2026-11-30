@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-label="Sohan Mandal — Building AI systems, data-driven products and modern web applications">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="wash" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#adc6ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#adc6ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#020617" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#020617" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1600" height="400" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1600" height="400" fill="#020617"/>
+    <rect width="1600" height="400" fill="url(#grid)"/>
+    <rect width="1600" height="400" fill="url(#wash)"/>
+    <rect width="1600" height="400" fill="url(#fade)"/>
+
+    <!-- agent graph -->
+    <g fill="none" stroke="#adc6ff" stroke-opacity="0.22" stroke-width="1.25">
+      <path d="M1180 120L1310 200L1440 110"/>
+      <path d="M1310 200L1290 310L1450 290"/>
+      <path d="M1180 120L1150 250L1290 310"/>
+      <path d="M1440 110L1450 290"/>
+      <path d="M1310 200L1450 290"/>
+      <path d="M1150 250L1310 200"/>
+    </g>
+    <g fill="#020617" stroke="#adc6ff" stroke-width="1.5">
+      <circle cx="1180" cy="120" r="7" stroke-opacity="0.55"/>
+      <circle cx="1440" cy="110" r="7" stroke-opacity="0.55"/>
+      <circle cx="1150" cy="250" r="6" stroke-opacity="0.45"/>
+      <circle cx="1290" cy="310" r="6" stroke-opacity="0.45"/>
+      <circle cx="1450" cy="290" r="7" stroke-opacity="0.55"/>
+    </g>
+    <circle cx="1310" cy="200" r="22" fill="#adc6ff" fill-opacity="0.06" stroke="#adc6ff" stroke-opacity="0.35"/>
+    <circle cx="1310" cy="200" r="9" fill="#adc6ff" fill-opacity="0.85"/>
+
+    <!-- copy -->
+    <text x="96" y="122" fill="#7c8599" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" letter-spacing="1">~/sohan1611</text>
+    <text x="92" y="210" fill="#dae2fd" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="600" letter-spacing="-2.5">Sohan Mandal</text>
+    <text x="96" y="262" fill="#c2c6d6" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" letter-spacing="-0.2">Building AI systems, data-driven products &amp; modern web applications</text>
+    <line x1="96" y1="300" x2="196" y2="300" stroke="#adc6ff" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="96" y="338" fill="#7c8599" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="0.5">B.Tech CSE · KIIT University   ·   Kolkata, India   ·   sohan16.com</text>
+
+    <rect x="0.5" y="0.5" width="1599" height="399" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  </g>
+</svg>
