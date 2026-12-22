@@ -1,92 +1,38 @@
-<img width="100%" alt="Sohan Mandal — Building AI systems, data-driven products and modern web applications" src="./assets/banner.svg" />
+<a href="https://sohan16.com"><picture><source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/hero-narrow-dark.svg"><source media="(max-width: 960px)" srcset="./assets/hero-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-wide-dark.svg"><img width="100%" alt="Sohan Mandal. Building AI systems, data-driven products and modern web applications. Studying B.Tech CSE at KIIT University, graduating in 2028, CGPA 8.75. Based in Kolkata, India. Open to internships." src="./assets/hero-wide-light.svg"></picture></a>
 
-<div align="center">
+**[Website](https://sohan16.com)** · **[LinkedIn](https://www.linkedin.com/in/sohanm16)** · **[Resume](https://sohan16.com/resume/Sohan_Mandal_Resume.pdf)** · **[Email](mailto:sohanmandal1611@gmail.com)**
 
-# Hi, I'm Sohan
+I build AI systems: multi-agent pipelines, retrieval and data-heavy products. Right now I'm working on [Aspirova](https://www.aspirova.org), learning data structures, algorithms and generative AI, and exploring data architecture and cybersecurity.
 
-<a href="https://github.com/sohan1611?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/followers/sohan1611.svg?variant=secondary&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="GitHub Followers" src="https://shieldcn.dev/github/followers/sohan1611.svg?variant=secondary&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a> <a href="https://github.com/sohan1611?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/user-stars/sohan1611.svg?variant=secondary&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="GitHub Stars" src="https://shieldcn.dev/github/user-stars/sohan1611.svg?variant=secondary&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Location-Kolkata-6366f1.svg?logo=googlemaps&amp;variant=ghost&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Location" src="https://shieldcn.dev/badge/Location-Kolkata-6366f1.svg?logo=googlemaps&amp;variant=ghost&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <a href="mailto:sohanmandal1611@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Open_to-Internships-16a34a.svg?logo=ri%3ALuBriefcase&amp;variant=ghost&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Open to internships" src="https://shieldcn.dev/badge/Open_to-Internships-16a34a.svg?logo=ri%3ALuBriefcase&amp;variant=ghost&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a>
+I'm open to internships. Ask me about agentic AI or full-stack builds.
 
-</div>
+### Selected work
 
-<img align="right" width="400" alt="sohan.ts" src="./assets/about.svg" />
+<a href="https://www.aspirova.org"><picture><source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/aspirova-narrow-dark.svg"><source media="(max-width: 960px)" srcset="./assets/aspirova-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/aspirova-wide-dark.svg"><img width="100%" alt="Aspirova (live). One searchable home for student opportunities. Daily crawlers index 57,000+ listings from 5,100+ companies, and every one links back to its original source." src="./assets/aspirova-wide-light.svg"></picture></a>
 
-### About Me
-- Currently building [**Aspirova**](https://www.aspirova.org) — one searchable home for student opportunities.
-- B.Tech CSE at **KIIT University** (2024–2028), CGPA **8.75**.
-- I build **AI systems** — multi-agent pipelines, retrieval and data-heavy products.
-- Exploring **data architecture** and **cybersecurity**.
-- Currently learning **Data Structures & Algorithms** and **Generative AI**.
-- Open to **internships** — ask me about agentic AI or full-stack builds.
+[Live site](https://www.aspirova.org) · [Case study](https://sohan16.com/projects/aspirova/) · [Code](https://github.com/sohan1611/Aspirova)
 
-### Social
-<a href="https://sohan16.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Website-sohan16.com-181717.svg?logo=ri%3ALuLink&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Website" src="https://shieldcn.dev/badge/Website-sohan16.com-181717.svg?logo=ri%3ALuLink&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a> <a href="https://www.linkedin.com/in/sohanm16"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-sohanm16-0A66C2.svg?logo=ri%3AFaLinkedin&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="LinkedIn" src="https://shieldcn.dev/badge/LinkedIn-sohanm16-0A66C2.svg?logo=ri%3AFaLinkedin&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a> <a href="mailto:sohanmandal1611@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email-sohanmandal1611-181717.svg?logo=gmail&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Email" src="https://shieldcn.dev/badge/Email-sohanmandal1611-181717.svg?logo=gmail&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a> <a href="https://sohan16.com/resume/Sohan_Mandal_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Resume-PDF-181717.svg?logo=ri%3ALuFileText&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Resume" src="https://shieldcn.dev/badge/Resume-PDF-181717.svg?logo=ri%3ALuFileText&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture></a>
+<a href="https://sohan16.com/projects/netcoop-ai/"><picture><source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/netcoop-ai-narrow-dark.svg"><source media="(max-width: 960px)" srcset="./assets/netcoop-ai-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/netcoop-ai-wide-dark.svg"><img width="100%" alt="NetCoop AI (24-hour build, IIT Bhubaneswar). Five specialist agents diagnose campus network faults over a typed JSON protocol and agree on one evidence-backed root cause, or say there isn’t enough evidence." src="./assets/netcoop-ai-wide-light.svg"></picture></a>
 
-<br clear="right" />
+[Case study and recorded demo](https://sohan16.com/projects/netcoop-ai/) · [Code](https://github.com/sohan1611/NetCoop-AI)
 
-### Selected Work
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://sohan16.com/projects/cogniflow/"><picture><source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/cogniflow-narrow-dark.svg"><source media="(max-width: 960px)" srcset="./assets/cogniflow-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/cogniflow-wide-dark.svg"><img width="100%" alt="CogniFlow (agentic tutor). Traces repeated failure to a missing prerequisite with Bayesian Knowledge Tracing, teaches it, then returns to the goal. 19% fewer attempts to mastery across 80 simulated students." src="./assets/cogniflow-wide-light.svg"></picture></a>
 
-**[Aspirova](https://www.aspirova.org)** <sub>· Live</sub>
+[Case study](https://sohan16.com/projects/cogniflow/) · [Code](https://github.com/sohan1611/BloodCoded_Agentic)
 
-<sub>Every student opportunity in one place — daily crawlers index 26,000+ listings from 4,700+ companies, with semantic search and AI resume matching.</sub>
+<a href="https://sohan16.com/projects/apex-intel/"><picture><source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/apex-intel-narrow-dark.svg"><source media="(max-width: 960px)" srcset="./assets/apex-intel-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/apex-intel-wide-dark.svg"><img width="100%" alt="Apex Intel (in progress). Multi-agent due diligence. Market, competitor and risk agents analyse a startup and write a structured investment memo." src="./assets/apex-intel-wide-light.svg"></picture></a>
 
-<sub>[Live](https://www.aspirova.org) · [Code](https://github.com/sohan1611/Aspirova)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[NetCoop AI](https://netcoop-ai.vercel.app)** <sub>· 24-hour build · IIT Bhubaneswar</sub>
-
-<sub>Five specialist agents diagnose campus network faults over a typed JSON protocol and agree on one evidence-backed root cause — or say there isn't enough evidence.</sub>
-
-<sub>[Live](https://netcoop-ai.vercel.app) · [Code](https://github.com/sohan1611/NetCoop-AI)</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[CogniFlow](https://cogniflow-nine.vercel.app/)** <sub>· Agentic tutor</sub>
-
-<sub>Traces repeated failure to a missing prerequisite with Bayesian Knowledge Tracing, teaches it, then returns to the goal — 19% fewer attempts to mastery.</sub>
-
-<sub>[Live](https://cogniflow-nine.vercel.app/) · [Code](https://github.com/sohan1611/BloodCoded_Agentic)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Apex Intel](https://apex-intel-nine.vercel.app)** <sub>· In progress</sub>
-
-<sub>Multi-agent due diligence: market, competitor and risk agents analyse a startup and write a structured investment memo.</sub>
-
-<sub>[Live](https://apex-intel-nine.vercel.app) · [Code](https://github.com/sohan1611/apex-intel)</sub>
-
-</td>
-</tr>
-</table>
+[Case study](https://sohan16.com/projects/apex-intel/) · [Code](https://github.com/sohan1611/apex-intel)
 
 ### Recognition
-- **Certificate of Merit** — Agentic AI Hackathon Grand Finale, Tech Zephyr 4.0 · IIT Bhubaneswar
-- **Machine Learning & Agentic AI** — Summer Training & Internship Program · E&ICT Academy, IIT Roorkee
-- **Build with AI** — GeeksforGeeks · **Adobe University Hackathon** — participant
 
-### Tech Stack
-<sub>**LANGUAGES**</sub><br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Python-3776AB.svg?logo=python&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Python" src="https://shieldcn.dev/badge/-Python-3776AB.svg?logo=python&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-TypeScript-3178C6.svg?logo=typescript&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="TypeScript" src="https://shieldcn.dev/badge/-TypeScript-3178C6.svg?logo=typescript&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-JavaScript-F7DF1E.svg?logo=javascript&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="JavaScript" src="https://shieldcn.dev/badge/-JavaScript-F7DF1E.svg?logo=javascript&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Java-ED8B00.svg?logo=openjdk&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Java" src="https://shieldcn.dev/badge/-Java-ED8B00.svg?logo=openjdk&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-C-A8B9CC.svg?logo=c&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="C" src="https://shieldcn.dev/badge/-C-A8B9CC.svg?logo=c&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-SQL-336791.svg?logo=postgresql&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="SQL" src="https://shieldcn.dev/badge/-SQL-336791.svg?logo=postgresql&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
+- **Certificate of Merit**, Agentic AI Hackathon Grand Finale, Tech Zephyr 4.0, IIT Bhubaneswar
+- **Machine Learning & Agentic AI**, Summer Training & Internship Program, E&ICT Academy, IIT Roorkee
+- **Build with AI**, GeeksforGeeks
+- **Adobe University Hackathon**, participant
 
-<sub>**FRAMEWORKS & AI**</sub><br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Next.js-000000.svg?logo=nextdotjs&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Next.js" src="https://shieldcn.dev/badge/-Next.js-000000.svg?logo=nextdotjs&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-React-61DAFB.svg?logo=react&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="React" src="https://shieldcn.dev/badge/-React-61DAFB.svg?logo=react&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-FastAPI-009688.svg?logo=fastapi&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="FastAPI" src="https://shieldcn.dev/badge/-FastAPI-009688.svg?logo=fastapi&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Tailwind_CSS-06B6D4.svg?logo=tailwindcss&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Tailwind CSS" src="https://shieldcn.dev/badge/-Tailwind_CSS-06B6D4.svg?logo=tailwindcss&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-LangGraph-1C3C3C.svg?logo=langgraph&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="LangGraph" src="https://shieldcn.dev/badge/-LangGraph-1C3C3C.svg?logo=langgraph&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-LangChain-1C3C3C.svg?logo=langchain&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="LangChain" src="https://shieldcn.dev/badge/-LangChain-1C3C3C.svg?logo=langchain&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-pandas-150458.svg?logo=pandas&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="pandas" src="https://shieldcn.dev/badge/-pandas-150458.svg?logo=pandas&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-scikit-learn-F7931E.svg?logo=scikitlearn&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="scikit-learn" src="https://shieldcn.dev/badge/-scikit-learn-F7931E.svg?logo=scikitlearn&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
+### Tech stack
 
-<sub>**DATA**</sub><br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-PostgreSQL-4169E1.svg?logo=postgresql&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="PostgreSQL" src="https://shieldcn.dev/badge/-PostgreSQL-4169E1.svg?logo=postgresql&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Supabase-3FCF8E.svg?logo=supabase&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Supabase" src="https://shieldcn.dev/badge/-Supabase-3FCF8E.svg?logo=supabase&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Redis-DC382D.svg?logo=redis&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Redis" src="https://shieldcn.dev/badge/-Redis-DC382D.svg?logo=redis&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Prisma-2D3748.svg?logo=prisma&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Prisma" src="https://shieldcn.dev/badge/-Prisma-2D3748.svg?logo=prisma&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-DuckDB-FFF000.svg?logo=duckdb&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="DuckDB" src="https://shieldcn.dev/badge/-DuckDB-FFF000.svg?logo=duckdb&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
+<picture><source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/stack-narrow-dark.svg"><source media="(max-width: 960px)" srcset="./assets/stack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-wide-dark.svg"><img width="100%" alt="Languages: Python, TypeScript, JavaScript, Java, C, SQL. Frameworks and AI: Next.js, React, FastAPI, Tailwind CSS, LangGraph, LangChain, pandas, scikit-learn. Data: PostgreSQL, Supabase, Redis, Prisma, DuckDB. Cloud and tooling: Vercel, Cloudflare, Docker, GitHub Actions, Pytest, Claude Code." src="./assets/stack-wide-light.svg"></picture>
 
-<sub>**CLOUD & TOOLING**</sub><br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Vercel-000000.svg?logo=vercel&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Vercel" src="https://shieldcn.dev/badge/-Vercel-000000.svg?logo=vercel&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Cloudflare-F38020.svg?logo=cloudflare&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Cloudflare" src="https://shieldcn.dev/badge/-Cloudflare-F38020.svg?logo=cloudflare&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Docker-2496ED.svg?logo=docker&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Docker" src="https://shieldcn.dev/badge/-Docker-2496ED.svg?logo=docker&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-GitHub_Actions-2088FF.svg?logo=githubactions&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="GitHub Actions" src="https://shieldcn.dev/badge/-GitHub_Actions-2088FF.svg?logo=githubactions&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Pytest-0A9EDC.svg?logo=pytest&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Pytest" src="https://shieldcn.dev/badge/-Pytest-0A9EDC.svg?logo=pytest&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/-Claude_Code-D97757.svg?logo=claude&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;font=geist"><img alt="Claude Code" src="https://shieldcn.dev/badge/-Claude_Code-D97757.svg?logo=claude&amp;variant=branded&amp;size=sm&amp;mode=light&amp;font=geist"></picture>
-
-<br />
-
-<div align="center">
-<sub>More projects, certificates and the full story at <a href="https://sohan16.com"><b>sohan16.com</b></a></sub>
-</div>
+More projects, certificates and the full story are at [sohan16.com](https://sohan16.com).
