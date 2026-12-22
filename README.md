@@ -8,7 +8,7 @@
 
 </div>
 
-<img align="right" width="400" vspace="10" alt="sohan.ts: studying B.Tech CSE at KIIT, building Aspirova and Apex Intel, focused on AI systems, data and security, learning DSA and GenAI, CGPA 8.75, open to internships" src="./assets/about.svg">
+<img align="right" width="400" alt="sohan.ts: studying B.Tech CSE at KIIT, building Aspirova and Apex Intel, focused on AI systems, data and security, learning DSA and GenAI, CGPA 8.75, open to internships" src="./assets/about.svg">
 
 ### About me
 
